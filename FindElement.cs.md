@@ -3,7 +3,7 @@
 Finds the first element in the current page that matches the specified CSS selector.
 
 ### Parameters
-- `selector` : A CSS selector that identifies the element to be found.
+- `selector` : A selector that identifies the element to be found.
 - `lockToLastPage` : An optional boolean parameter indicating whether to search only the last page in the `_context.Pages` collection. Default value is `false`.
 - `retries` : An optional integer parameter indicating the number of times to retry the search in case of a failure. Default value is `3`.
 
