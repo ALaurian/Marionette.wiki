@@ -11,6 +11,11 @@ Welcome to the Marionette wiki!
 | Loops | https://github.com/ALaurian/Marionette/wiki/Loops.cs |
 | Workflow | https://github.com/ALaurian/Marionette/wiki/Workflow.cs |
 
+## Excel:
+| Page | Link |
+| --- | --- |
+| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+
 ## Performers:
 | Page | Link |
 | --- | --- |
