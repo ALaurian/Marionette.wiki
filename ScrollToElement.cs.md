@@ -1,9 +1,9 @@
 ## ScrollToElement(string selector, bool lockToLastPage = false)
 
-Scrolls the page to bring an element specified by a CSS selector into view.
+Scrolls the page to bring an element specified by a selector into view.
 
 ### Parameters
-- `selector` : A `string` value representing a CSS selector for the element.
+- `selector` : A `string` value representing a selector for the element.
 - `lockToLastPage` : A `bool` value indicating whether to lock to the last page. Default is `false`.
 
 ### Returns
