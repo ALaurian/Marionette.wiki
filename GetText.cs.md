@@ -3,7 +3,7 @@
 Gets the text content of an element on a page specified by a CSS selector.
 
 ### Parameters
-- `selector` : A `string` value representing a CSS selector for the element.
+- `selector` : A `string` value representing a selector for the element.
 - `expectBlank` : A `bool` value indicating whether to expect a blank text content. Default is `false`.
 - `lockToLastPage` : A `bool` value indicating whether to lock to the last page. Default is `false`.
 
