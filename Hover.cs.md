@@ -1,9 +1,9 @@
 ## Hover(string selector, bool lockToLastPage = false)
 
-Performs a hover action on an element on a page specified by a CSS selector.
+Performs a hover action on an element on a page specified by a selector.
 
 ### Parameters
-- `selector` : A `string` value representing a CSS selector for the element.
+- `selector` : A `string` value representing a selector for the element.
 - `lockToLastPage` : A `bool` value indicating whether to lock to the last page. Default is `false`.
 
 ### Returns
