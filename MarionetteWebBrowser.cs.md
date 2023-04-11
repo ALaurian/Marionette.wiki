@@ -39,11 +39,4 @@ The class has the following private methods:
   - `browserPath`: A string that represents the path to the browser executable.
 - `ConfigureLogger()`: A method that is used to configure the logger for the class.
 
-Finally, the class also has the following private event handlers:
-
-- `DownloadHandler(IDownload download)`: An event handler that is called when a file is downloaded.
-  - `download`: An instance of `IDownload`, which represents the downloaded file.
-- `DialogHandler(IDialog dialog)`: An event handler that is called when a dialog box is shown.
-  - `dialog`: An instance of `IDialog`, which represents the dialog box.
-
 The purpose of this class is to provide a convenient interface for interacting with a web browser using Playwright. The class allows the user to start a new browser session or connect to an existing session, configure the browser, and interact with web pages. The class also provides logging functionality to help diagnose issues.
