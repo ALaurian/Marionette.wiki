@@ -5,6 +5,12 @@ Welcome to the Marionette wiki!
 | --- | --- |
 | MarionetteWebBrowser | https://github.com/ALaurian/Marionette/wiki/MarionetteWebBrowser.cs |
 
+## Handlers:
+| Page | Link |
+| --- | --- |
+| DialogHandler| https://github.com/ALaurian/Marionette/wiki/DialogHandler.cs |
+| DownloadHandler| https://github.com/ALaurian/Marionette/wiki/DownloadHandler.cs |
+
 ## Workflow:
 | Page | Link |
 | --- | --- |
