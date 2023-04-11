@@ -1,9 +1,9 @@
 ## GetAttribute(string selector, string attributeName, bool lockToLastPage = false)
 
-Gets the value of an attribute of an element specified by a CSS selector on a page.
+Gets the value of an attribute of an element specified by a selector on a page.
 
 ### Parameters
-- `selector` : A `string` value representing a CSS selector for the element.
+- `selector` : A `string` value representing a selector for the element.
 - `attributeName` : A `string` value representing the name of the attribute to get the value of.
 - `lockToLastPage` : A `bool` value indicating whether to lock to the last page. Default is `false`.
 
