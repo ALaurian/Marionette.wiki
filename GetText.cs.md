@@ -1,6 +1,6 @@
 ## GetText(string selector, bool expectBlank = false, bool lockToLastPage = false)
 
-Gets the text content of an element on a page specified by a CSS selector.
+Gets the text content of an element on a page specified by a selector.
 
 ### Parameters
 - `selector` : A `string` value representing a selector for the element.
