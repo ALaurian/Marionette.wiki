@@ -3,7 +3,7 @@
 Returns a list of all descendant elements matching the specified CSS selector.
 
 ### Parameters
-- `selector` : A CSS selector that identifies the descendant elements to be returned.
+- `selector` : A selector that identifies the descendant elements to be returned.
 
 ### Returns
 - A `List<IElementHandle>` containing all descendant elements that match the specified selector.
