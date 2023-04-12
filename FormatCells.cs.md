@@ -1,11 +1,4 @@
-## `FormatCells(object sheet, string range, string fontName = "Calibri", int fontSize = 11,
-        bool isBold = false,
-        bool isItalic = false, bool isUnderline = false, bool isDoubleUnderline = false,
-        XlHAlign horizontalAlignment = XlHAlign.xlHAlignLeft,
-        XlVAlign verticalAlignment = XlVAlign.xlVAlignTop, bool wrapText = false,
-        bool hasBorders = true, Color? borderColor = null,
-        XlLineStyle borderLineStyle = XlLineStyle.xlLineStyleNone, XlBorderWeight borderWidth = XlBorderWeight.xlThin,
-        Color? cellColor = null)`
+## `FormatCells(object sheet, string range, string fontName = "Calibri", int fontSize = 11, bool isBold = false, bool isItalic = false, bool isUnderline = false, bool isDoubleUnderline = false, XlHAlign horizontalAlignment = XlHAlign.xlHAlignLeft, XlVAlign verticalAlignment = XlVAlign.xlVAlignTop, bool wrapText = false, bool hasBorders = true, Color? borderColor = null, XlLineStyle borderLineStyle = XlLineStyle.xlLineStyleNone, XlBorderWeight borderWidth = XlBorderWeight.xlThin,  Color? cellColor = null)`
 
 This method formats the cells in a Microsoft Excel worksheet. It allows users to format the font, alignment, border, and cell background color.
 
