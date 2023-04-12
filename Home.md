@@ -46,7 +46,7 @@ Welcome to the Marionette wiki!
 | FindAndReplaceValue| https://github.com/ALaurian/Marionette/wiki/FindAndReplaceValue.cs |
 | FindFirstAndLastDataRow| https://github.com/ALaurian/Marionette/wiki/FindFirstAndLastDataRow.cs |
 | FormatAsTable| https://github.com/ALaurian/Marionette/wiki/FormatAsTable.cs |
-| FormatCell| https://github.com/ALaurian/Marionette/wiki/FormatCell.cs |
+| FormatCells| https://github.com/ALaurian/Marionette/wiki/FormatCells.cs |
 | GetColumnValue| https://github.com/ALaurian/Marionette/wiki/GetColumnValue.cs |
 | GetExcelColumnName| https://github.com/ALaurian/Marionette/wiki/GetExcelColumnName.cs |
 | GetRangeValue| https://github.com/ALaurian/Marionette/wiki/GetRangeValue.cs |
