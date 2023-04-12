@@ -25,6 +25,8 @@ Welcome to the Marionette wiki!
 | BusinessRuleException| https://github.com/ALaurian/Marionette/wiki/BusinessRuleException.cs |
 | OrchestratorConnection| https://github.com/ALaurian/Marionette/wiki/OrchestratorConnection.cs |
 | QueueItem| https://github.com/ALaurian/Marionette/wiki/QueueItem.cs |
+| Asset| https://github.com/ALaurian/Marionette/wiki/Asset.cs |
+| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
 
 
 ## Excel:
