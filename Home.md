@@ -31,14 +31,27 @@ Welcome to the Marionette wiki!
 | Page | Link |
 | --- | --- |
 | Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
-| Excel| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| AppendRange| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| AutoFill| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| ClearSheetRangeTable| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| Close| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| CopyPaste| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| DeleteCell| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| DeleteColumn| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| DeleteRange| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| DeleteRow| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| ExecuteMacro| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| FillRange| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| Filter| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| FindAndReplaceValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| FindFirstAndLastDataRow| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| FormatAsTable| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| FormatCell| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetColumnValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetExcelColumnName| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
 
 ## Performers:
 | Page | Link |
