@@ -52,6 +52,12 @@ Welcome to the Marionette wiki!
 | GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
 | GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
 | GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
+| GetRangeValue| https://github.com/ALaurian/Marionette/wiki/Excel.cs |
 
 ## Performers:
 | Page | Link |
