@@ -1,6 +1,6 @@
 Welcome to the Marionette wiki!
 
-## Main:
+## Browsers:
 | Page | Link |
 | --- | --- |
 | MarionetteWebBrowser | https://github.com/ALaurian/Marionette/wiki/MarionetteWebBrowser.cs |
