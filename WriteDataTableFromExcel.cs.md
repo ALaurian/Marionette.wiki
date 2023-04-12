@@ -1,4 +1,4 @@
-## `WriteDataTableToExcel(object sheet, int headerAt = 1, bool headerless = false)`
+## `WriteDataTableFromExcel(object sheet, int headerAt = 1, bool headerless = false)`
 
 ### Parameters
 - `sheet` : `object` : The sheet name or index where the data is to be read from.
