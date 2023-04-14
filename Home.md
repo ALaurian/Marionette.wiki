@@ -27,17 +27,18 @@ Welcome to the Marionette wiki!
 | QueueItem| https://github.com/ALaurian/Marionette/wiki/QueueItem.cs |
 | Asset| https://github.com/ALaurian/Marionette/wiki/Asset.cs |
 | Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| AddToQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| ClearQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| CloseConnection| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| ConvertDataTableToQueueItemList| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| CreateQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| DeleteQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| DeleteQueueItem| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| ReceiveData| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| RetrieveSecureString| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| StoreSecureString| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| StoreSecureString| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| AddToQueue| https://github.com/ALaurian/Marionette/wiki/AddToQueue.cs |
+| ClearQueue| https://github.com/ALaurian/Marionette/wiki/ClearQueue.cs |
+| CloseConnection| https://github.com/ALaurian/Marionette/wiki/CloseConnection.cs |
+| ConvertDataTableToQueueItemList| https://github.com/ALaurian/Marionette/wiki/ConvertDataTableToQueueItemList.cs |
+| CreateQueue| https://github.com/ALaurian/Marionette/wiki/CreateQueue.cs |
+| DeleteQueue| https://github.com/ALaurian/Marionette/wiki/DeleteQueue.cs |
+| DeleteQueueItem| https://github.com/ALaurian/Marionette/wiki/DeleteQueueItem.cs |
+| ReceiveData| https://github.com/ALaurian/Marionette/wiki/ReceiveData.cs |
+| RetrieveSecureString| https://github.com/ALaurian/Marionette/wiki/RetrieveSecureString.cs |
+| StoreSecureString| https://github.com/ALaurian/Marionette/wiki/StoreSecureString.cs |
+| TableExists| https://github.com/ALaurian/Marionette/wiki/TableExists.cs |
+| UpdateQueueItem| https://github.com/ALaurian/Marionette/wiki/UpdateQueueItem.cs |
 
 
 ## Excel:
