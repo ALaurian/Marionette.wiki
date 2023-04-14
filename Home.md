@@ -48,7 +48,7 @@ Welcome to the Marionette wiki!
 | AppendRange| https://github.com/ALaurian/Marionette/wiki/AppendRange.cs |
 | AutoFill| https://github.com/ALaurian/Marionette/wiki/AutoFill.cs |
 | ClearSheetRangeTable| https://github.com/ALaurian/Marionette/wiki/ClearSheetRangeTable.cs |
-| Close| https://github.com/ALaurian/Marionette/wiki/Close.cs |
+| Close| https://github.com/ALaurian/Marionette/wiki/[Excel]Close.cs |
 | CopyPaste| https://github.com/ALaurian/Marionette/wiki/CopyPaste.cs |
 | DeleteCell| https://github.com/ALaurian/Marionette/wiki/DeleteCell.cs |
 | DeleteColumn| https://github.com/ALaurian/Marionette/wiki/DeleteColumn.cs |
