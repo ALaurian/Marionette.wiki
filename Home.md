@@ -18,9 +18,9 @@ Welcome to the Marionette wiki!
 | DoubleClick| https://github.com/ALaurian/Marionette/wiki/[Win]DoubleClick.cs |
 | DoubleRightClick| https://github.com/ALaurian/Marionette/wiki/DoubleRightClick.cs |
 | ElementScreenshot| https://github.com/ALaurian/Marionette/wiki/ElementScreenshot.cs |
-| GetText| https://github.com/ALaurian/Marionette/wiki/GetText.cs |
+| GetText| https://github.com/ALaurian/Marionette/wiki/[Win]GetText.cs |
 | RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-| SendKey| https://github.com/ALaurian/Marionette/wiki/SendKey.cs |
+| SendKey| https://github.com/ALaurian/Marionette/wiki/[Win]SendKey.cs |
 | SendKeyCombination| https://github.com/ALaurian/Marionette/wiki/SendKeyCombination.cs |
 | SendText| https://github.com/ALaurian/Marionette/wiki/SendText.cs |
 
