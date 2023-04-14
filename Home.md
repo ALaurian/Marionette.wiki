@@ -15,17 +15,14 @@ Welcome to the Marionette wiki!
 | RefreshDesktop| https://github.com/ALaurian/Marionette/wiki/RefreshDesktop.cs |
 | Click| https://github.com/ALaurian/Marionette/wiki/[Win]Click.cs |
 | DesktopScreenshot| https://github.com/ALaurian/Marionette/wiki/DesktopScreenshot.cs |
-| DoubleClick| https://github.com/ALaurian/Marionette/wiki/DoubleClick.cs |
+| DoubleClick| https://github.com/ALaurian/Marionette/wiki/[Win]DoubleClick.cs |
 | DoubleRightClick| https://github.com/ALaurian/Marionette/wiki/DoubleRightClick.cs |
 | ElementScreenshot| https://github.com/ALaurian/Marionette/wiki/ElementScreenshot.cs |
 | GetText| https://github.com/ALaurian/Marionette/wiki/GetText.cs |
 | RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
-
+| SendKey| https://github.com/ALaurian/Marionette/wiki/SendKey.cs |
+| SendKeyCombination| https://github.com/ALaurian/Marionette/wiki/SendKeyCombination.cs |
+| SendText| https://github.com/ALaurian/Marionette/wiki/SendText.cs |
 
 
 ## Handlers:
