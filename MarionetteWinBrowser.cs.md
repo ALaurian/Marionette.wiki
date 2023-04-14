@@ -3,11 +3,20 @@
 ### Parameters
 - None
 
+### Properties
+- `private UIA3Automation _automation`
+- `private Window ActiveWindow`
+- `private AutomationElement ActiveElement`
+- `private List<AutomationElement> ActiveElements`
+- `private List<AutomationElement> _desktop`
+- `public int retryCount`
+- `public TimeSpan RetryTimeSpan`
+
 ### Returns
-- void
+- None
 
 ### Remarks
-- Constructor method for the MarionetteWinBrowser class.
-- Initializes the UIA3Automation object and populates the _desktop list with all AutomationElements on the desktop.
-- Sets the default retry count and time span for retrying automation operations.
-- Can be called to create an instance of the MarionetteWinBrowser class.
+- The `MarionetteWinBrowser` class is a wrapper for the UIA3Automation library.
+- It is designed to work with Windows-based applications and provides methods to interact with UI elements.
+- The constructor initializes the `_automation` object, retrieves all elements from the desktop, and stores them in the `_desktop` list.
+- The `retryCount` and `RetryTimeSpan` properties are used to control the number of retries and the time between retries for certain methods within the class. These can be adjusted as needed.
