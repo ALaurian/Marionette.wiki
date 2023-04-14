@@ -27,11 +27,17 @@ Welcome to the Marionette wiki!
 | QueueItem| https://github.com/ALaurian/Marionette/wiki/QueueItem.cs |
 | Asset| https://github.com/ALaurian/Marionette/wiki/Asset.cs |
 | Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
-| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| AddToQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| ClearQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| CloseConnection| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| ConvertDataTableToQueueItemList| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| CreateQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| DeleteQueue| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| DeleteQueueItem| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| ReceiveData| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| RetrieveSecureString| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| StoreSecureString| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| StoreSecureString| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
 
 
 ## Excel:
