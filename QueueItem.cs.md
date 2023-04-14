@@ -1,27 +1,28 @@
-## QueueItem Class
+## `QueueItem(string, string, string, int, Guid, string, Dictionary<string,object>, QueueItemPriority, string, string, string, int, string, Dictionary<string,object>, string, QueueItemStatus, Orchestrator) : void`
 
-The `QueueItem` class represents an item in a queue to be processed by the `Marionette.Orchestrator` system.
+### Parameters
+- `assignedTo` : string - The assigned user or group of the queue item.
+- `deferDate` : string - The date and time when the queue item is scheduled to start processing.
+- `dueDate` : string - The date and time by which the queue item must be processed.
+- `id` : int - The ID of the queue item.
+- `itemkey` : Guid - The unique key of the queue item.
+- `lastProcessingOn` : string - The date and time when the queue item was last processed.
+- `output` : Dictionary<string,object> - The output of the queue item.
+- `priority` : QueueItemPriority - The priority of the queue item.
+- `progress` : string - The progress of the queue item.
+- `queueName` : string - The name of the queue to which the queue item belongs.
+- `reference` : string - The reference of the queue item.
+- `retryno` : int - The number of times the queue item has been retried.
+- `reviewStatus` : string - The review status of the queue item.
+- `specificContent` : Dictionary<string,object> - The specific content of the queue item.
+- `startTransactionTime` : string - The date and time when the transaction started.
+- `status` : QueueItemStatus - The status of the queue item.
+- `orchestrator` : Orchestrator - The orchestrator object associated with the queue item.
 
-### Properties
-- `AssignedTo`: A string value representing the user assigned to the queue item.
-- `DeferDate`: A `DateTime` value representing the date when the queue item is scheduled to be deferred.
-- `DueDate`: A `DateTime` value representing the due date of the queue item.
-- `Id`: An integer value representing the unique identifier of the queue item.
-- `ItemKey`: A `Guid` value representing the unique key of the queue item.
-- `LastProcessingOn`: A string value representing the date and time when the queue item was last processed.
-- `Output`: A `Dictionary<string, object>` containing the output of the queue item.
-- `Priority`: A `QueueItemPriority` value representing the priority of the queue item.
-- `Progress`: A string value representing the progress of the queue item.
-- `QueueName`: A string value representing the name of the queue to which the item belongs.
-- `Reference`: A string value representing the reference of the queue item.
-- `RetryNo`: An integer value representing the number of times the queue item has been retried.
-- `ReviewStatus`: A string value representing the review status of the queue item.
-- `SpecificContent`: A `Dictionary<string, object>` containing the specific content of the queue item.
-- `StartTransactionTime`: A `DateTime` value representing the start time of the transaction for the queue item.
-- `Status`: A `QueueItemStatus` value representing the status of the queue item.
-
-### Constructor
-- `QueueItem(string assignedTo, DateTime deferDate, DateTime dueDate, int id, Guid itemKey, string lastProcessingOn, Dictionary<string, object> output, QueueItemPriority priority, string progress, string queueName, string reference, int retryNo, string reviewStatus, Dictionary<string, object> specificContent, DateTime startTransactionTime, QueueItemStatus status)`: Initializes a new instance of the `QueueItem` class with the specified parameters.
+### Returns
+- None
 
 ### Remarks
-The `QueueItem` class contains information about a single item in a queue, including its status, priority, due date, and other properties necessary for processing the item. The class is used extensively in the `Marionette.Orchestrator` system.
+- This is the constructor for the QueueItem class, which represents a queue item in the Marionette Orchestrator. It takes in various properties of the queue item and sets them as instance variables. It also registers the orchestrator object associated with the queue item.
+- The `NotifyPropertyChanged` method is called whenever a property of the queue item is changed. This method then updates the queue item in the orchestrator by calling the `UpdateQueueItem` method.
+- The `IsInitialized` method is used to determine if all the required properties of the queue item have been initialized.
