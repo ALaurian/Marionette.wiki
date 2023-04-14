@@ -27,6 +27,11 @@ Welcome to the Marionette wiki!
 | QueueItem| https://github.com/ALaurian/Marionette/wiki/QueueItem.cs |
 | Asset| https://github.com/ALaurian/Marionette/wiki/Asset.cs |
 | Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
+| Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
 
 
 ## Excel:
