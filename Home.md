@@ -20,10 +20,10 @@ Welcome to the Marionette wiki!
 ## Orchestrator:
 | Page | Link |
 | --- | --- |
+| Orchestrator| https://github.com/ALaurian/Marionette/wiki/Orchestrator.cs |
 | QueueItemPriority| https://github.com/ALaurian/Marionette/wiki/QueueItemPriority.cs |
 | QueueItemStatus| https://github.com/ALaurian/Marionette/wiki/QueueItemStatus.cs |
 | BusinessRuleException| https://github.com/ALaurian/Marionette/wiki/BusinessRuleException.cs |
-| Orchestrator| https://github.com/ALaurian/Marionette/wiki/Orchestrator.cs |
 | QueueItem| https://github.com/ALaurian/Marionette/wiki/QueueItem.cs |
 | Asset| https://github.com/ALaurian/Marionette/wiki/Asset.cs |
 | Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
