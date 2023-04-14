@@ -4,6 +4,29 @@ Welcome to the Marionette wiki!
 | Page | Link |
 | --- | --- |
 | MarionetteWebBrowser | https://github.com/ALaurian/Marionette/wiki/MarionetteWebBrowser.cs |
+| MarionetteWinBrowser | https://github.com/ALaurian/Marionette/wiki/MarionetteWinBrowser.cs |
+
+## Windows Automation:
+| Page | Link |
+| --- | --- |
+| SetActiveElement| https://github.com/ALaurian/Marionette/wiki/SetActiveElement.cs |
+| SetActiveElements| https://github.com/ALaurian/Marionette/wiki/SetActiveElements.cs |
+| SetActiveWindow| https://github.com/ALaurian/Marionette/wiki/SetActiveWindow.cs |
+| RefreshDesktop| https://github.com/ALaurian/Marionette/wiki/RefreshDesktop.cs |
+| Click| https://github.com/ALaurian/Marionette/wiki/[Win]Click.cs |
+| DesktopScreenshot| https://github.com/ALaurian/Marionette/wiki/DesktopScreenshot.cs |
+| DoubleClick| https://github.com/ALaurian/Marionette/wiki/DoubleClick.cs |
+| DoubleRightClick| https://github.com/ALaurian/Marionette/wiki/DoubleRightClick.cs |
+| ElementScreenshot| https://github.com/ALaurian/Marionette/wiki/ElementScreenshot.cs |
+| GetText| https://github.com/ALaurian/Marionette/wiki/GetText.cs |
+| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
+| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
+| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
+| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
+| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
+| RightClick| https://github.com/ALaurian/Marionette/wiki/RightClick.cs |
+
+
 
 ## Handlers:
 | Page | Link |
