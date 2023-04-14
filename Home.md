@@ -86,6 +86,8 @@ Welcome to the Marionette wiki!
 | ScrollToElement | https://github.com/ALaurian/Marionette/wiki/ScrollToElement.cs |
 | SendKey | https://github.com/ALaurian/Marionette/wiki/SendKey.cs |
 | SetText | https://github.com/ALaurian/Marionette/wiki/SetText.cs |
+| Check | https://github.com/ALaurian/Marionette/wiki/Check.cs |
+| UnCheck | https://github.com/ALaurian/Marionette/wiki/UnCheck.cs |
 
 ## Pages:
 | Page | Link |
