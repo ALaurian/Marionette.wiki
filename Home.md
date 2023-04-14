@@ -23,7 +23,7 @@ Welcome to the Marionette wiki!
 | QueueItemPriority| https://github.com/ALaurian/Marionette/wiki/QueueItemPriority.cs |
 | QueueItemStatus| https://github.com/ALaurian/Marionette/wiki/QueueItemStatus.cs |
 | BusinessRuleException| https://github.com/ALaurian/Marionette/wiki/BusinessRuleException.cs |
-| OrchestratorConnection| https://github.com/ALaurian/Marionette/wiki/OrchestratorConnection.cs |
+| Orchestrator| https://github.com/ALaurian/Marionette/wiki/Orchestrator.cs |
 | QueueItem| https://github.com/ALaurian/Marionette/wiki/QueueItem.cs |
 | Asset| https://github.com/ALaurian/Marionette/wiki/Asset.cs |
 | Credential| https://github.com/ALaurian/Marionette/wiki/Credential.cs |
