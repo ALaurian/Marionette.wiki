@@ -17,5 +17,3 @@ The `Credential` class represents a set of credentials consisting of a `Name` st
 The `Credential` class is commonly used to store sensitive information such as passwords, API keys, or access tokens. The `SecureString` class is used to provide additional protection for the sensitive data by storing it in memory in an encrypted form. 
 
 It is recommended to use `Credential` instances only when necessary, and to dispose of them as soon as they are no longer needed to reduce the risk of the sensitive information being exposed. When creating `Credential` instances, it is important to securely dispose of the `SecureString` object containing the sensitive data after it is no longer needed. 
-
-Additionally, it is important to use caution when passing `Credential` objects between components or over a network, as
