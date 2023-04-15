@@ -25,7 +25,7 @@ Welcome to the Marionette wiki!
 | SendText| https://github.com/ALaurian/Marionette/wiki/SendText.cs |
 
 
-## Handlers:
+## Web Handlers:
 | Page | Link |
 | --- | --- |
 | DialogHandler| https://github.com/ALaurian/Marionette/wiki/DialogHandler.cs |
@@ -106,7 +106,7 @@ Welcome to the Marionette wiki!
 | WriteCell| https://github.com/ALaurian/Marionette/wiki/WriteCell.cs |
 | WriteDataTableFromExcel| https://github.com/ALaurian/Marionette/wiki/WriteDataTableFromExcel.cs |
 
-## Performers:
+## Web Performers:
 | Page | Link |
 | --- | --- |
 | Click | https://github.com/ALaurian/Marionette/wiki/Click.cs |
@@ -121,7 +121,7 @@ Welcome to the Marionette wiki!
 | Check | https://github.com/ALaurian/Marionette/wiki/Check.cs |
 | UnCheck | https://github.com/ALaurian/Marionette/wiki/UnCheck.cs |
 
-## Pages:
+## Web Pages:
 | Page | Link |
 | --- | --- |
 | ActivatePage | https://github.com/ALaurian/Marionette/wiki/ActivatePage.cs |
@@ -135,7 +135,7 @@ Welcome to the Marionette wiki!
 | RefreshPage | https://github.com/ALaurian/Marionette/wiki/RefreshPage.cs |
 | SetPageSize | https://github.com/ALaurian/Marionette/wiki/SetPageSize.cs |
 
-## Dialogs:
+## Web Dialogs:
 | Page | Link |
 | --- | --- |
 | AcceptDialog | https://github.com/ALaurian/Marionette/wiki/AcceptDialog.cs |
@@ -143,14 +143,14 @@ Welcome to the Marionette wiki!
 | DismissDialog | https://github.com/ALaurian/Marionette/wiki/DismissDialog.cs |
 | DismissDialogIf | https://github.com/ALaurian/Marionette/wiki/DismissDialogIf.cs |
 
-## Downloads:
+## Web Downloads:
 | Page | Link |
 | --- | --- |
 | GetDownloadedFiles | https://github.com/ALaurian/Marionette/wiki/GetDownloadedFiles.cs |
 | SetFileLocation | https://github.com/ALaurian/Marionette/wiki/SetFileLocation.cs |
 | SetFilesLocation | https://github.com/ALaurian/Marionette/wiki/SetFilesLocation.cs |
 
-## Crawlers:
+## Web Crawlers:
 | Page | Link |
 | --- | --- |
 | FindAllChildren | https://github.com/ALaurian/Marionette/wiki/FindAllChildren.cs |
