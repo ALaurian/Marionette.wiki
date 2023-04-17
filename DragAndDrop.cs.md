@@ -10,8 +10,8 @@
 
 ### Remarks
 - This method is used to perform a drag and drop operation on a web page.
-- The `fromSelector` parameter specifies the CSS selector of the element to be dragged.
-- The `toSelector` parameter specifies the CSS selector of the element to drop the dragged element onto.
+- The `fromSelector` parameter specifies the selector of the element to be dragged.
+- The `toSelector` parameter specifies the selector of the element to drop the dragged element onto.
 - The `page` parameter specifies the page object containing the elements to drag and drop.
 - The method first brings the page to the front by calling `BringToFrontAsync()` method of the `page` object.
 - Then, it performs the drag and drop operation by calling the `DragAndDropAsync()` method of the `page` object with the specified selectors and default options.
