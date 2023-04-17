@@ -120,6 +120,8 @@ Welcome to the Marionette wiki!
 | SetText | https://github.com/ALaurian/Marionette/wiki/SetText.cs |
 | Check | https://github.com/ALaurian/Marionette/wiki/Check.cs |
 | UnCheck | https://github.com/ALaurian/Marionette/wiki/UnCheck.cs |
+| DragAndDrop| https://github.com/ALaurian/Marionette/wiki/DragAndDrop.cs |
+| Scrape | https://github.com/ALaurian/Marionette/wiki/Scrape.cs |
 
 ## Web Pages:
 | Page | Link |
@@ -132,8 +134,13 @@ Welcome to the Marionette wiki!
 | GetPageByIndex | https://github.com/ALaurian/Marionette/wiki/GetPageByIndex.cs |
 | Navigate | https://github.com/ALaurian/Marionette/wiki/Navigate.cs |
 | NewPage | https://github.com/ALaurian/Marionette/wiki/NewPage.cs |
-| RefreshPage | https://github.com/ALaurian/Marionette/wiki/RefreshPage.cs |
-| SetPageSize | https://github.com/ALaurian/Marionette/wiki/SetPageSize.cs |
+| AddCookies| https://github.com/ALaurian/Marionette/wiki/AddCookies.cs |
+| CallApi| https://github.com/ALaurian/Marionette/wiki/CallApi.cs |
+| DeleteAllCookies| https://github.com/ALaurian/Marionette/wiki/DeleteAllCookies.cs |
+| ExecuteJavaScript| https://github.com/ALaurian/Marionette/wiki/ExecuteJavaScript.cs |
+| GetCookies| https://github.com/ALaurian/Marionette/wiki/GetCookies.cs |
+| GoBack| https://github.com/ALaurian/Marionette/wiki/GoBack.cs |
+| GoForward | https://github.com/ALaurian/Marionette/wiki/GoForward.cs |
 
 ## Web Dialogs:
 | Page | Link |
