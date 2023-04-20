@@ -156,6 +156,8 @@ Welcome to the Marionette wiki!
 | GetDownloadedFiles | https://github.com/ALaurian/Marionette/wiki/GetDownloadedFiles.cs |
 | SetFileLocation | https://github.com/ALaurian/Marionette/wiki/SetFileLocation.cs |
 | SetFilesLocation | https://github.com/ALaurian/Marionette/wiki/SetFilesLocation.cs |
+| GetDownloadedFilePath| https://github.com/ALaurian/Marionette/wiki/GetDownloadedFilePath.cs |
+
 
 ## Web Crawlers:
 | Page | Link |
